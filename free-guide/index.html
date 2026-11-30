@@ -216,7 +216,7 @@ var FS='precision mediump float;uniform vec2 r;uniform float t;uniform vec2 m;un
 'vec3 l=normalize(vec3(.55+(m.x-.5)*.5,.6+(m.y-.5)*.4,.8));float df=max(dot(n,l),0.);float sp=pow(max(dot(reflect(-l,n),vec3(0.,0.,1.)),0.),16.);'+
 'vec3 q=mix(b,a,smoothstep(.1,.95,df));q=mix(q,c,smoothstep(.2,1.,h*.5+.5)*.45);q+=s*sp*.13;gl_FragColor=vec4(q,1.);}';
 var sv=0;
-function silk(cv,pal,q){q=q||.7;
+function silk(cv,pal,q){if(!cv)return;q=q||.7;
  var g=cv.getContext('webgl',{antialias:false,alpha:false,powerPreference:'low-power'});if(!g){cv.style.display='none';return}
  function sh(ty,src){var o=g.createShader(ty);g.shaderSource(o,src);g.compileShader(o);return o}
  var pr=g.createProgram();g.attachShader(pr,sh(g.VERTEX_SHADER,'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}'));g.attachShader(pr,sh(g.FRAGMENT_SHADER,FS));g.linkProgram(pr);
