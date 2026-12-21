@@ -31,6 +31,25 @@ dialog.pop .x{position:absolute;right:14px;top:14px;width:34px;height:34px;borde
 </style><link id="wine-f" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet"><link id="caps-f" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,500&display=swap" rel="stylesheet"><style id="caps">
 body .ap :is(h1,h2,.h2,.big,.scene-title),body .ap .break p.big,html body .dw.dw.dw h1,html body .dw.dw.dw h2,.legal-b h1,.legal-b h2{font-family:"Playfair Display",Georgia,serif!important;font-weight:500!important;text-transform:uppercase!important;letter-spacing:.012em!important;line-height:1.16!important}
 body .ap :is(h1,h2,.h2,.big,.scene-title) :is(em,.c),html body .dw.dw.dw.dw :is(h1,h2) :is(em,i){font-family:"Great Vibes",cursive!important;font-style:normal!important;font-weight:400!important;text-transform:none!important;letter-spacing:0!important;font-size:1.3em!important;line-height:.98!important;-webkit-text-stroke:.35px currentColor}
+</style><style id="izryazano">
+@media(min-width:901px){body .ap header.bar>.wrap{max-width:1400px!important}}
+/* мокъпите: по-горе, по-големи, чисто изрязани; Али без квадрати */
+@media(min-width:901px){
+body .ap .wn.band:has(h1) .split{max-width:1400px;grid-template-columns:minmax(0,.74fr) minmax(0,1.26fr);gap:36px;align-items:start}
+body .ap .wn.band:has(h1){padding-top:64px}
+body .ap .wn.band:has(h1) h1{font-size:clamp(38px,4vw,58px)}
+body .ap .wn.band:has(h1) figure.photo{margin:0 -34px 0 0}
+body .ap .hero .wrap:has(.ff-hero-mock){align-items:start;max-width:1400px;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr)}
+body .ap .hero:has(.ff-hero-mock){padding-top:56px}
+body .ap .hero:has(.ff-hero-mock) h1{font-size:clamp(38px,3.9vw,58px)}
+body .ap .hero-visual:has(.ff-hero-mock){padding-block:0}
+body .ap .hero-visual .ff-hero-mock{width:100%!important;margin:0!important}
+body .ap .hm-hero-grid{align-items:end}body .ap .hm-hero{padding-bottom:0!important}body .ap .hm-hero-copy{align-self:center;padding-bottom:56px}}
+@media(max-width:900px){body .ap .hero-visual .ff-hero-mock{width:100%!important;margin:0!important}}
+body .ap .ff-hero-mock{aspect-ratio:1477/739!important;background-position:center top!important}
+body .ap :is(figure.photo,.hm-hero-photo):has(img[src*="/a/cut-"])::after{display:none!important}
+body .ap :is(figure.photo,.hm-hero-photo) img[src*="/a/cut-"]{border-radius:0!important;box-shadow:none!important;aspect-ratio:auto!important;object-fit:contain!important;width:100%;height:auto;max-height:760px;filter:drop-shadow(0 18px 30px rgba(20,0,0,.35))}
+body .ap figure.photo img[src*="/a/cut-"]{filter:none;-webkit-mask:linear-gradient(#000 84%,transparent),linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(#000 84%,transparent),linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-composite:intersect}
 </style></head><body><div id="rawhtml-88cb61e2" class="sc-eqUfWQ kDIfoX"><style>
 @import url("https://fonts.googleapis.com/css2?family=Italiana&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Open+Sans:wght@400;600&display=swap");
 /* Sidehustle with Alice: off-white + blush surfaces, ink type, burgundy brand colour (60/25/15). Feminine, luxe, editorial: thin caps display, italic accent words, square burgundy banners, burgundy pills for CTAs. */
@@ -302,7 +321,7 @@ body:has(.ap) { background: #FDFAFB; }
         <p class="disclose">Affiliate link — I may earn a commission if you join, at no extra cost to you.</p>
       </div>
       <figure class="photo">
-        <img src="/a/493b69ef-burg2-mockup-dwa.webp" alt="Digital Wealth Academy on laptop and phone" style="aspect-ratio:auto;object-fit:contain" loading="eager">
+        <img src="/a/chist-burg2-mockup-dwa.webp" alt="Digital Wealth Academy on laptop and phone" style="aspect-ratio:auto;object-fit:contain" loading="eager">
       </figure>
     </div>
   </section>
@@ -313,7 +332,7 @@ body:has(.ap) { background: #FDFAFB; }
   <section class="band">
     <div class="wrap split rev">
       <figure class="photo">
-        <img src="/a/b3bbee8b-photo-4.webp" alt="Alexandrina at her desk" loading="lazy">
+        <img src="/a/cut-ali-beige.webp" alt="Alexandrina in a beige blazer" loading="lazy">
         <p class="tag">Same you. <b>More possibilities.</b></p>
       </figure>
       <div class="stack">
@@ -856,7 +875,7 @@ body:has(.ap) { background: #FDFAFB; }
   <section class="band">
     <div class="wrap split rev">
       <figure class="photo">
-        <img src="/a/43cf42ee-photo-2.webp" alt="Alexandrina in a black suit" loading="lazy">
+        <img src="/a/cut-ali-black-suit.webp" alt="Alexandrina in a black suit" loading="lazy">
         <p class="tag">Your path. <b>Your way.</b></p>
       </figure>
       <div class="stack">

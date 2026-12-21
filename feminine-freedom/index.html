@@ -31,6 +31,29 @@ dialog.pop .x{position:absolute;right:14px;top:14px;width:34px;height:34px;borde
 </style><link id="wine-f" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet"><link id="caps-f" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,500&display=swap" rel="stylesheet"><style id="caps">
 body .ap :is(h1,h2,.h2,.big,.scene-title),body .ap .break p.big,html body .dw.dw.dw h1,html body .dw.dw.dw h2,.legal-b h1,.legal-b h2{font-family:"Playfair Display",Georgia,serif!important;font-weight:500!important;text-transform:uppercase!important;letter-spacing:.012em!important;line-height:1.16!important}
 body .ap :is(h1,h2,.h2,.big,.scene-title) :is(em,.c),html body .dw.dw.dw.dw :is(h1,h2) :is(em,i){font-family:"Great Vibes",cursive!important;font-style:normal!important;font-weight:400!important;text-transform:none!important;letter-spacing:0!important;font-size:1.3em!important;line-height:.98!important;-webkit-text-stroke:.35px currentColor}
+</style><style id="izryazano">
+/* снимките на Али: изрязани, без рамки */
+body .ap div.photo{background-color:transparent!important;background-size:contain!important;background-position:center bottom!important;background-repeat:no-repeat!important;border-radius:0!important;box-shadow:none!important;border:0!important;aspect-ratio:4/5!important;max-width:560px!important;-webkit-mask:linear-gradient(#000 86%,transparent)!important;mask:linear-gradient(#000 86%,transparent)!important}
+body .ap div.photo::after,body .ap div.photo::before{display:none!important}
+
+@media(min-width:901px){body .ap header.bar>.wrap{max-width:1400px!important}}
+/* мокъпите: по-горе, по-големи, чисто изрязани; Али без квадрати */
+@media(min-width:901px){
+body .ap .wn.band:has(h1) .split{max-width:1400px;grid-template-columns:minmax(0,.74fr) minmax(0,1.26fr);gap:36px;align-items:start}
+body .ap .wn.band:has(h1){padding-top:64px}
+body .ap .wn.band:has(h1) h1{font-size:clamp(38px,4vw,58px)}
+body .ap .wn.band:has(h1) figure.photo{margin:0 -34px 0 0}
+body .ap .hero .wrap:has(.ff-hero-mock){align-items:start;max-width:1400px;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr)}
+body .ap .hero:has(.ff-hero-mock){padding-top:56px}
+body .ap .hero:has(.ff-hero-mock) h1{font-size:clamp(38px,3.9vw,58px)}
+body .ap .hero-visual:has(.ff-hero-mock){padding-block:0}
+body .ap .hero-visual .ff-hero-mock{width:100%!important;margin:0!important}
+body .ap .hm-hero-grid{align-items:end}body .ap .hm-hero{padding-bottom:0!important}body .ap .hm-hero-copy{align-self:center;padding-bottom:56px}}
+@media(max-width:900px){body .ap .hero-visual .ff-hero-mock{width:100%!important;margin:0!important}}
+body .ap .ff-hero-mock{aspect-ratio:1477/739!important;background-position:center top!important}
+body .ap :is(figure.photo,.hm-hero-photo):has(img[src*="/a/cut-"])::after{display:none!important}
+body .ap :is(figure.photo,.hm-hero-photo) img[src*="/a/cut-"]{border-radius:0!important;box-shadow:none!important;aspect-ratio:auto!important;object-fit:contain!important;width:100%;height:auto;max-height:760px;filter:drop-shadow(0 18px 30px rgba(20,0,0,.35))}
+body .ap figure.photo img[src*="/a/cut-"]{-webkit-mask:linear-gradient(#000 88%,transparent);mask:linear-gradient(#000 88%,transparent)}
 </style></head><body><div id="rawhtml-fc3a721b" class="sc-eqUfWQ kDIfoX"><style>
 @import url("https://fonts.googleapis.com/css2?family=Italiana&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Open+Sans:wght@400;600&display=swap");
 /* Layout: editorial single column on off-white, alternating with full-bleed blush and wine bands; real photos of Alexandrina, type carries the rest. */
@@ -700,7 +723,7 @@ body:has(.ap) { background: #FDFAFB; }
         </div>
       </div>
       <div class="hero-visual">
-        <div class="mockup ff-hero-mock" style="background-image:url('/a/3a9d30f0-burg2-mockup-feminine-freedom.webp')" role="img" aria-label="Feminine Freedom bundle shown on a book, desktop monitor, tablet, phone, workbook and laptop"></div>
+        <div class="mockup ff-hero-mock" style="background-image:url('/a/chist-burg2-mockup-feminine-freedom.webp')" role="img" aria-label="Feminine Freedom bundle shown on a book, desktop monitor, tablet, phone, workbook and laptop"></div>
       </div>
     </div>
   </section><!-- what-you-get-2411 --><section style="padding:34px 0 38px"><div class="wrap" style="display:grid;gap:22px"><p class="eyebrow" style="text-align:center">What you get</p><ul style="display:flex;flex-wrap:wrap;gap:26px;justify-content:center;margin:0;padding:0"><li style="display:grid;gap:8px;justify-items:center;align-content:start;text-align:center;flex:1 1 190px;max-width:280px;list-style:none"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#520303" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"></path><path d="M14 3v4h4"></path></svg><b style="font-weight:600;font-size:17px;color:#1C1A1A">6 e-books + a planner (PDF)</b><span style="font-size:15px;line-height:1.5;color:#565656">Over 310 pages you can read anywhere</span></li><li style="display:grid;gap:8px;justify-items:center;align-content:start;text-align:center;flex:1 1 190px;max-width:280px;list-style:none"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#520303" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M10 9.5v5l4-2.5z"></path></svg><b style="font-weight:600;font-size:17px;color:#1C1A1A">18-minute start-here video</b><span style="font-size:15px;line-height:1.5;color:#565656">I show you where to begin</span></li><li style="display:grid;gap:8px;justify-items:center;align-content:start;text-align:center;flex:1 1 190px;max-width:280px;list-style:none"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#520303" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3L5 13.5h6L10 21l8-10.5h-6z"></path></svg><b style="font-weight:600;font-size:17px;color:#1C1A1A">Your own private page</b><span style="font-size:15px;line-height:1.5;color:#565656">Everything is in one place, ready to download</span></li></ul></div></section>
@@ -718,7 +741,7 @@ body:has(.ap) { background: #FDFAFB; }
         </ul>
         <p class="bigquote">but “Do I want to?”</p>
       </div>
-      <div class="photo" style="background-image:url('/a/5eea7a78-ali-black-suit.webp')" role="img" aria-label="Alexandrina Petkova in a pink suit"></div>
+      <div class="photo" style="background-image:url('/a/cut-ali-pink-suit.webp')" role="img" aria-label="Alexandrina Petkova in a pink suit"></div>
     </div>
   </section>
   <!-- FREEDOM IS THE GOAL -->
@@ -813,7 +836,7 @@ body:has(.ap) { background: #FDFAFB; }
   <!-- TO HAVE A CHOICE -->
   <section class="band duo flip duoA">
     <div class="wrap">
-      <div class="photo" style="background-image:url('/a/43ddbc8e-photo-3.webp')" role="img" aria-label="Alexandrina Petkova in a cream suit"></div>
+      <div class="photo" style="background-image:url('/a/cut-ali-white-satin.webp')" role="img" aria-label="Alexandrina Petkova in a cream suit"></div>
       <div class="duo-copy">
         <p class="sub">For me, the true goal is another:</p>
         <h2 class="h2">To have <em>a choice.</em></h2>
@@ -934,7 +957,7 @@ body:has(.ap) { background: #FDFAFB; }
         <p class="eyebrow">And most importantly:</p>
         <p class="bigquote">How can I become a woman who trusts herself, in love, in her dreams and with money?</p>
       </div>
-      <div class="photo" style="background-image:url('/a/5ac54b0f-photo-1.webp')" role="img" aria-label="Alexandrina Petkova at her desk"></div>
+      <div class="photo" style="background-image:url('/a/cut-ali-white-bow.webp')" role="img" aria-label="Alexandrina Petkova at her desk"></div>
     </div>
   </section>
   <!-- WHAT THIS REALLY MEANS -->
@@ -1096,7 +1119,7 @@ body:has(.ap) { background: #FDFAFB; }
   <!-- NOT A COMPETITION -->
   <section class="band duo flip duoC">
     <div class="wrap">
-      <div class="photo" style="background-image:url('/a/740ef490-ali-beige-suit-2.webp')" role="img" aria-label="Alexandrina Petkova seated in a pink suit"></div>
+      <div class="photo" style="background-image:url('/a/cut-ali-champagne-wrap.webp')" role="img" aria-label="Alexandrina Petkova seated in a pink suit"></div>
       <div class="duo-copy">
         <h2 class="h2 ff-h2-long">I don’t want to <em>depend</em> on a man. But I also don’t want to <em>fight</em> him.</h2>
         <p class="lede">I want to be a woman who can stand on her own, because <strong>she chooses it.</strong></p>
@@ -1430,7 +1453,7 @@ button.bs-loading:not(#z1#z2#z3)::after{content:"";position:absolute;left:50%;to
 @media(prefers-reduced-motion:reduce){:is(.ap,.lk,.wl,.wt,.dw) .btn,button[id^="submit-button-"]:not(#z1#z2#z3),button[id^="button-"]:not(#z1#z2#z3),button[id^="paymentbutton-"]:not(#z1#z2#z3),button[id^="upsellagreebutton-"]:not(#z1#z2#z3),button[id^="upselldisagreebutton-"]:not(#z1#z2#z3){transition:none!important}html.bs-ready :is(:is(.ap,.lk,.wl,.wt,.dw) .btn,button[id^="submit-button-"]:not(#z1#z2#z3),button[id^="button-"]:not(#z1#z2#z3),button[id^="paymentbutton-"]:not(#z1#z2#z3),button[id^="upsellagreebutton-"]:not(#z1#z2#z3),button[id^="upselldisagreebutton-"]:not(#z1#z2#z3)){transition:none!important}button.bs-loading:not(#z1#z2#z3)::after{animation-duration:2s}}
 :is(:is(.ap,.lk,.wl,.wt,.dw) .btn,button[id^="submit-button-"]:not(#z1#z2#z3),button[id^="button-"]:not(#z1#z2#z3),button[id^="paymentbutton-"]:not(#z1#z2#z3),button[id^="upsellagreebutton-"]:not(#z1#z2#z3),button[id^="upselldisagreebutton-"]:not(#z1#z2#z3)):active{filter:brightness(.88)}
 </style>
-</div><div class="order"><div><h3>Order summary</h3><div class="sum"><img src="/a/3a9d30f0-burg2-mockup-feminine-freedom.webp" alt=""><div>Feminine Freedom Bundle<b>$ 47</b></div></div></div>
+</div><div class="order"><div><h3>Order summary</h3><div class="sum"><img src="/a/chist-burg2-mockup-feminine-freedom.webp" alt=""><div>Feminine Freedom Bundle<b>$ 47</b></div></div></div>
 <div><h3>Payment method</h3><p>Credit or debit card. You pay on the secure Stripe page, and your guides open right after that.</p><a class="pay" href="https://buy.stripe.com/7sY14p5AHgGdeyn7tC0x203" rel="noopener">GET IT NOW!</a><small>14-day guarantee: if the guides aren't for you, write to me at info@alexandrina-digital.com. Your data is used only for your order, as described in the <a href="/privacy/">Privacy Policy</a>.</small></div></div><div id="rawhtml-fde2f08d" class="sc-eqUfWQ kDIfoX"><div class="ap">
   <section class="band ff-explore">
     <div class="wrap ff-stack">
@@ -1440,7 +1463,7 @@ button.bs-loading:not(#z1#z2#z3)::after{content:"";position:absolute;left:50%;to
       </div>
       <div class="cards ff-explore-grid" style="max-width:560px;margin-inline:auto;grid-template-columns:1fr">
         <a class="card ff-explore-card" href="/dwa/">
-          <img src="/a/493b69ef-burg2-mockup-dwa.webp" alt="Digital Wealth Academy shown on book, monitor, tablet, phone and laptop" loading="lazy" width="1500" height="752">
+          <img src="/a/chist-burg2-mockup-dwa.webp" alt="Digital Wealth Academy shown on book, monitor, tablet, phone and laptop" loading="lazy" width="1500" height="752">
           <p class="ba-label">Partner program</p>
           <h3>Digital Wealth Academy</h3>
           <span class="ff-more">Learn more →</span>

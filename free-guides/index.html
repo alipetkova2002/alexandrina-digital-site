@@ -31,18 +31,40 @@ dialog.pop .x{position:absolute;right:14px;top:14px;width:34px;height:34px;borde
 </style><link id="wine-f" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet"><link id="caps-f" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,500&display=swap" rel="stylesheet"><style id="caps">
 body .ap :is(h1,h2,.h2,.big,.scene-title),body .ap .break p.big,html body .dw.dw.dw h1,html body .dw.dw.dw h2,.legal-b h1,.legal-b h2{font-family:"Playfair Display",Georgia,serif!important;font-weight:500!important;text-transform:uppercase!important;letter-spacing:.012em!important;line-height:1.16!important}
 body .ap :is(h1,h2,.h2,.big,.scene-title) :is(em,.c),html body .dw.dw.dw.dw :is(h1,h2) :is(em,i){font-family:"Great Vibes",cursive!important;font-style:normal!important;font-weight:400!important;text-transform:none!important;letter-spacing:0!important;font-size:1.3em!important;line-height:.98!important;-webkit-text-stroke:.35px currentColor}
+</style><style id="izryazano">
+/* снимките на Али: изрязани, без рамки */
+body .ap div.photo{background-color:transparent!important;background-size:contain!important;background-position:center bottom!important;background-repeat:no-repeat!important;border-radius:0!important;box-shadow:none!important;border:0!important;aspect-ratio:4/5!important;max-width:560px!important;-webkit-mask:linear-gradient(#000 86%,transparent)!important;mask:linear-gradient(#000 86%,transparent)!important}
+body .ap div.photo::after,body .ap div.photo::before{display:none!important}
+
+/* мокъпите: по-горе, по-големи, чисто изрязани; Али без квадрати */
+@media(min-width:901px){
+body .ap .wn.band:has(h1) .split{max-width:1400px;grid-template-columns:minmax(0,.74fr) minmax(0,1.26fr);gap:36px;align-items:start}
+body .ap .wn.band:has(h1){padding-top:64px}
+body .ap .wn.band:has(h1) h1{font-size:clamp(38px,4vw,58px)}
+body .ap .wn.band:has(h1) figure.photo{margin:0 -34px 0 0}
+body .ap .hero .wrap:has(.ff-hero-mock){align-items:start;max-width:1400px;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr)}
+body .ap .hero:has(.ff-hero-mock){padding-top:56px}
+body .ap .hero:has(.ff-hero-mock) h1{font-size:clamp(38px,3.9vw,58px)}
+body .ap .hero-visual:has(.ff-hero-mock){padding-block:0}
+body .ap .hero-visual .ff-hero-mock{width:100%!important;margin:0!important}
+body .ap .hm-hero-grid{align-items:end}body .ap .hm-hero{padding-bottom:0!important}body .ap .hm-hero-copy{align-self:center;padding-bottom:56px}}
+@media(max-width:900px){body .ap .hero-visual .ff-hero-mock{width:100%!important;margin:0!important}}
+body .ap .ff-hero-mock{aspect-ratio:1477/739!important;background-position:center top!important}
+body .ap :is(figure.photo,.hm-hero-photo):has(img[src*="/a/cut-"])::after{display:none!important}
+body .ap :is(figure.photo,.hm-hero-photo) img[src*="/a/cut-"]{border-radius:0!important;box-shadow:none!important;aspect-ratio:auto!important;object-fit:contain!important;width:100%;height:auto;max-height:760px;filter:drop-shadow(0 18px 30px rgba(20,0,0,.35))}
+body .ap figure.photo img[src*="/a/cut-"]{-webkit-mask:linear-gradient(#000 88%,transparent);mask:linear-gradient(#000 88%,transparent)}
 </style></head><body><div id="rawhtml-73475c98" class="sc-eqUfWQ kDIfoX"><style>
 @import url("https://fonts.googleapis.com/css2?family=Italiana&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Open+Sans:wght@400;600&display=swap");
 /* ============================================================
    PHOTOS: paste the Systeme.io link of each uploaded photo here
    ============================================================ */
 .ap {
-  --photo-1: url("/a/5ac54b0f-photo-1.webp");
-  --photo-2: url("/a/43cf42ee-photo-2.webp");
-  --photo-3: url("/a/43ddbc8e-photo-3.webp");
-  --photo-4: url("/a/b3bbee8b-photo-4.webp");
-  --photo-5: url("/a/740ef490-ali-beige-suit-2.webp");
-  --mockup: url("/a/216013c8-burg2-mockup-free-guide.webp");
+  --photo-1: url("/a/cut-ali-white-bow.webp");
+  --photo-2: url("/a/cut-ali-black-suit.webp");
+  --photo-3: url("/a/cut-ali-white-satin.webp");
+  --photo-4: url("/a/cut-ali-beige.webp");
+  --photo-5: url("/a/cut-ali-pink-suit.webp");
+  --mockup: url("/a/chist-burg2-mockup-free-guide.webp");
 }
 /* Layout: editorial single column on off-white, alternating with full-bleed blush and wine bands; real photos of Alexandrina, type carries the rest. */
 .ap {
